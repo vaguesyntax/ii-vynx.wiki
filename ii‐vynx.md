@@ -49,7 +49,16 @@ Current limitations are:
 
 If you do _very important things_ on your pc, consider disabling hyprscrolling plugin.
 
-You can enable `Use workspace map` options to properly define your monitor's starting workspaces. Use case: I am using workspaces 1-10 on my main monitor and 11-20 on the second. Workspace map changes the workspace handling on monitor according to workspace map. Default workspace map is 0,10. You can change it in config file.
+### Multiple monitor setup
+
+Almost every change/rework made in this repo mainly supports workspace-binded multi-monitor usage. This means:
+- 1-10 -> 1st monitor
+- 11-20 -> 2nd monitor and so on..
+
+This kind of usage simplifies workspace logic, avoids workspace conflicts, and makes scrolling / overview behavior consistent, which is why its the main focus of this repo.
+
+Other workflows are _technically possible_ but they are not in the main focus. You can use [hyprsome](https://github.com/sopa0/hyprsome) (deprecated but still works) or [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) inorder to achieve this.
+
 
 <div align="center">
    <h1>～ timetable ～</h1>
