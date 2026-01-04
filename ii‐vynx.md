@@ -55,7 +55,7 @@ You can enable `Use workspace map` options to properly define your monitor's sta
    <h1>～ timetable ～</h1>
 </div>
 
-This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [here](https://github.com/end-4/dots-hyprland/pull/2539), so its not mine. You can follow instructions on how to setup the timetable and sync it with google calendar [here](https://danklinux.com/docs/dankmaterialshell/calendar-integration)
+This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [this PR](https://github.com/end-4/dots-hyprland/pull/1887), so its not mine. You can follow instructions on how to setup the timetable and sync it with google calendar [here](https://danklinux.com/docs/dankmaterialshell/calendar-integration)
 
 <div align="center">
    <h1>～ credits ～</h1>
