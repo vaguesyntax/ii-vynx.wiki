@@ -45,7 +45,9 @@ If you do _very important things_ on your pc, consider disabling hyprscrolling p
 
 You can enable `Use workspace map` options to properly define your monitor's starting workspaces. Use case: I am using workspaces 1-10 on my main monitor and 11-20 on the second. Workspace map changes the workspace handling on monitor according to workspace map. Default workspace map is 0,10. You can change it in config file.
 
-# Credits:
+<div align="center">
+   <h1>～ credits ～</h1>
+</div>
 
 **[end-4](https://github.com/end-4): Creator of illogical-impulse, alien**
 
