@@ -25,14 +25,14 @@ This installs hyprscrolling plugin and enables it, but you also have to set your
 
 **Please follow instructions on my [plugin repo](https://github.com/vaguesyntax/hyprscrolling) to properly configure hyprland settings and your keybinds.**
 
-### Usage
+### Usage:
 
 After installing the plugin, go to:
 `ii settings → Interface → Overview`
 
 Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior.
 
-### Known Issues and Limitations
+### Known Issues and Limitations:
 
 While the hyprscrolling implementation is usable for daily usage, it is not completely bug-proof.
 
