@@ -14,7 +14,13 @@ Hyprscrolling introduces a horizontal, scroll-based tiling model inspired by Nir
 
 You have to use my hyprscrolling plugin inorder to make shell run commands and communicate with plugin's dispatchers. Official hyprscrolling plugin should work in hyprland layout, but It will not react to shell actions like moving windows etc. 
 
-To install, simply run these on your terminal:
+First, you have to delete the old hyprscrolling plugin if you have one:
+
+```
+hyprpm remove hyprscrolling
+```
+
+And then to install, simply run these on your terminal:
 
 ```
 hyprpm add https://github.com/vaguesyntax/hyprscrolling
