@@ -30,7 +30,7 @@ This installs hyprscrolling plugin and enables it, but you also have to set your
 After installing the plugin, go to:
 `ii settings → Interface → Overview`
 
-Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior.
+Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior. **(WIP)** And you can also select `scrolling` overview style to have a Niri-like scrollable overview. 
 
 ### Known Issues and Limitations:
 
