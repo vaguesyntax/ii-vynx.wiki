@@ -5,7 +5,7 @@
 This wiki showes how you can implement built-in functionalities to your setup. Do changes at your own risk. If you really think there is a bug or a problem in my dots or in my hyprscrolling plugin, please open a Github Issue or contact me on Discord. Please use [original dots](https://github.com/end-4/dots-hyprland) for a more stable hyprland dots.
 
 <div align="center">
-   <h1>～ hyprscrolling implementation ～</h1>
+   <h1>～ hyprscrolling implementation (wip) ～</h1>
 </div>
 
 Hyprscrolling introduces a horizontal, scroll-based tiling model inspired by Niri. Instead of shrinking and resizing windows (which makes them hard to work with) as more are added, windows are placed side by side and navigated by scrolling. 
@@ -44,6 +44,12 @@ Current limitations are:
 If you do _very important things_ on your pc, consider disabling hyprscrolling plugin.
 
 You can enable `Use workspace map` options to properly define your monitor's starting workspaces. Use case: I am using workspaces 1-10 on my main monitor and 11-20 on the second. Workspace map changes the workspace handling on monitor according to workspace map. Default workspace map is 0,10. You can change it in config file.
+
+<div align="center">
+   <h1>～ timetable ～</h1>
+</div>
+
+This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [here](https://github.com/end-4/dots-hyprland/pull/2539), so its not mine. You can follow instructions on how to setup the timetable and sync it with google calendar [here](https://danklinux.com/docs/dankmaterialshell/calendar-integration)
 
 <div align="center">
    <h1>～ credits ～</h1>
