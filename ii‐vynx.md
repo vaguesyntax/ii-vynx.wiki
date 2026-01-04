@@ -32,7 +32,7 @@ After installing the plugin, go to:
 
 Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior.
 
-## Known Issues and Limitations
+### Known Issues and Limitations
 
 While the hyprscrolling implementation is usable for daily usage, it is not completely bug-proof.
 
