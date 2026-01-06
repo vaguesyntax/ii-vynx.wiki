@@ -11,7 +11,7 @@ This wiki showes how you can implement built-in functionalities to your setup. D
 Hyprscrolling introduces a horizontal, scroll-based tiling model inspired by Niri. Instead of shrinking and resizing windows (which makes them hard to work with) as more are added, windows are placed side by side and navigated by scrolling. 
 
 <div align="center">
-   <h1>～ installation ～</h1>
+   <h2>＊ installation ＊</h2>
 </div>
 
 You have to use my hyprscrolling plugin inorder to make shell run commands and communicate with plugin's dispatchers. Official hyprscrolling plugin should work in hyprland layout, but It will not react to shell actions like moving windows etc. 
@@ -34,7 +34,7 @@ This installs hyprscrolling plugin and enables it, but you also have to set your
 **Please follow instructions on my [plugin repo](https://github.com/vaguesyntax/hyprscrolling) to properly configure hyprland settings and your keybinds.**
 
 <div align="center">
-   <h1>～ usage ～</h1>
+   <h2>＊ usage ＊</h2>
 </div>
 
 After installing the plugin, go to:
