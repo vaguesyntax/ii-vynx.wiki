@@ -1,5 +1,3 @@
-# Known Issues and Limitations
-
 While the hyprscrolling implementation is usable for daily usage, it is not completely bug-proof.
 
 ### Moving and resizing windows
