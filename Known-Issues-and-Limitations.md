@@ -1,0 +1,25 @@
+# Known Issues and Limitations
+
+While the hyprscrolling implementation is usable for daily usage, it is not completely bug-proof.
+
+### Moving and resizing windows
+
+Window resizing glitches wen windows are moved or resized with built-in hyprland functions (holding `SUPER` and left click to move, right click to resize). To avoid issues you should use plugin keybinds or scrolling overview style to move windows across workspaces. And this will unlikely to be fixed or properly implemented.
+
+### Multi-Monitor Setups
+
+Almost every change or rework made in this repo mainly focuses on supporting workspace-binded multi-monitor usage. This means:
+- 1-10 -> binded to 1st monitor,
+- 11-20 -> binded to 2nd montior and so on..
+
+This kind of usage simplies the workspace logic, avoids workspace conflicts and makes scrolling layout and overview behavior more consistent, which is why its the main focus of this repo.
+
+Other workflows are technically possible but they are not in the main focus and will likely to have unstable use cases.
+
+To have a workspace-binded multi-monitor setup, you can use:
+- [hyprsome](https://github.com/sopa0/hyprsome) plugin, (deprecated, but still functional and personally used)
+- [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) plugins inorder to achieve this.
+
+### Rare hyprland crashes
+
+Unfortunately Hyprland loves to crash whenever it sees an oppurtinity. If Hyprland crashes and you can identify a reproducible cause related to this plugin, please consider opening an issue in the hyprscrolling plugin repository. This would be greatly appreciated.
