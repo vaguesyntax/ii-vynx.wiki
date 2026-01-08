@@ -18,6 +18,12 @@ To have a workspace-binded multi-monitor setup, you can use:
 - [hyprsome](https://github.com/sopa0/hyprsome) plugin, (deprecated, but still functional and personally used)
 - [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) plugins inorder to achieve this.
 
+After binding your workspaces to monitors, you should enable the “Use workspace map” option on the relevant components (such as Workspaces and Overview).
+
+Then, configure your workspaceMap according to your setup:
+- Use [0, 10] if your workspaces are bound like 1–10, 11–20
+- Use [0, 5] if your workspaces are bound like 1–5, 6–10, etc.
+
 ### Rare hyprland crashes
 
 Unfortunately Hyprland loves to crash whenever it sees an oppurtinity. If Hyprland crashes and you can identify a reproducible cause related to this plugin, please consider opening an issue in the hyprscrolling plugin repository. This would be greatly appreciated.
