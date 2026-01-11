@@ -59,6 +59,21 @@ Please refer to [this wiki page](https://github.com/vaguesyntax/ii-vynx/wiki/Kno
 This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [this PR](https://github.com/end-4/dots-hyprland/pull/1887), so its not mine. You can follow instructions on how to setup the timetable and sync it with google calendar [here](https://danklinux.com/docs/dankmaterialshell/calendar-integration)
 
 <div align="center">
+   <h1>～ notes ～</h1>
+</div>
+
+The notes widget in the overlay now supports multiple tabs.
+
+After updating or switching to this version, your existing notes may appear missing. Do not worry, your notes are not deleted. They are still stored locally and can be restored manually. To restore your notes:
+
+1. Navigate to following directory: `~/.local/state/quickshell/user`
+2. Copy the content of `notes.txt`
+3. Paste the copied content into the content field of any tab inside `notes.json`
+
+After that you can delete the old `notes.txt` file, its not used anymore.
+
+
+<div align="center">
    <h1>～ credits ～</h1>
 </div>
 
