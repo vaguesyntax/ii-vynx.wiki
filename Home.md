@@ -59,7 +59,7 @@ This dots also include a timetable that you can see when you toggle your cheatsh
    <h1>～ notes ～</h1>
 </div>
 
-The notes widget in the overlay now supports multiple tabs. You can add and edit the tabs with the existing buttons in the widget. To delete any tab, use `SHIFT+DELETE` key kombination.
+The notes widget in the overlay now supports multiple tabs. You can add and edit the tabs with the existing buttons in the widget. To delete any tab, use `SHIFT+DELETE` key combination.
 
 After updating or switching to this version, your existing notes may appear missing. Do not worry, your notes are not deleted. They are still stored locally and can be restored manually. To restore your notes:
 
