@@ -24,6 +24,14 @@ Then, configure your workspaceMap according to your setup:
 - Use [0, 10] if your workspaces are bound like 1–10, 11–20
 - Use [0, 5] if your workspaces are bound like 1–5, 6–10, etc.
 
+### Reseting your config file
+
+After an option gets added or tweaked to config.json, you may have to reset your config file inorder to see the effect on your side. (It's a known issue and unlikely to be fixed because of the nature of config files). You don't have to reset your config every time you update the dots, but you should update it when you don't see new options in the settings app (or config.json file).
+
+**IMPORTANT**: Resetting your config will **completely default your config option values**, it means that **your config options will be gone**. **Backup your config file** mannually **before** resetting your config file.
+
+To reset your config, simply kill the existing quickshell instance with `pkill qs`, delete your config.json file and restart the shell with `SUPER+CTRL+R`.
+
 ### Rare hyprland crashes
 
 Unfortunately Hyprland loves to crash whenever it sees an oppurtinity. If Hyprland crashes and you can identify a reproducible cause related to this plugin, please consider opening an issue in the hyprscrolling plugin repository. This would be greatly appreciated.
