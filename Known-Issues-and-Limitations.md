@@ -26,7 +26,9 @@ Then, configure your workspaceMap according to your setup:
 
 ### Reseting your config file
 
-After an option gets added or tweaked to config.json, you may have to reset your config file inorder to see the effect on your side. (It's a known issue and unlikely to be fixed because of the nature of config files). You don't have to reset your config every time you update the dots, but you should update it when you don't see new options in the settings app (or config.json file).
+After an option gets added or tweaked to config.json, you may have to reset your config file inorder to see the effect on your side. (It's a known issue and unlikely to be fixed because of the nature of config files). 
+
+You don't have to reset your config every time you update the dots (actually you don't have to reset your config in most cases, but do this only if its necessary), but you should update it when you don't see new options in the settings app (or config.json file).
 
 **IMPORTANT**: Resetting your config will **completely default your config option values**, it means that **your config options will be gone**. **Backup your config file** mannually **before** resetting your config file.
 
