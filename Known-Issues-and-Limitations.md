@@ -1,5 +1,11 @@
 While the hyprscrolling implementation is usable for daily usage, it is not completely bug-proof.
 
+### Known bugs
+
+- Empty media widget on overlay, still WIP.
+- Lyrics sometimes desync with the media, toggle the media to fix it. Working on it.
+- Deleting notes tabs deletes the wrong index, dont delete any of your tabs for now.
+
 ### Moving and resizing windows
 
 Window resizing glitches wen windows are moved or resized with built-in hyprland functions (holding `SUPER` and left click to move, right click to resize). To avoid issues you should use plugin keybinds or scrolling overview style to move windows across workspaces. And this will unlikely to be fixed or properly implemented.
