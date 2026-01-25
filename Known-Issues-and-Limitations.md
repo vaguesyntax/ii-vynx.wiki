@@ -2,7 +2,6 @@ While the hyprscrolling implementation is usable for daily usage, it is not comp
 
 ### Known bugs
 
-- Empty media widget on overlay, still WIP.
 - Lyrics sometimes desync with the media, toggle the media to fix it. Working on it.
 - Deleting notes tabs deletes the wrong index, dont delete any of your tabs for now.
 
