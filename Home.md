@@ -65,7 +65,7 @@ After updating or switching to this version, your existing notes may appear miss
 
 1. Navigate to following directory: `~/.local/state/quickshell/user`
 2. Copy the content of `notes.txt`
-3. Paste the copied content into the content field of any tab inside `notes.json`
+3. Paste the copied content into the `content field` of any tab inside `notes.json`
 
 After that you can delete the old `notes.txt` file, its not used anymore.
 
