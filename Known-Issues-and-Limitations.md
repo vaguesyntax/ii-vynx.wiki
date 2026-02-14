@@ -18,7 +18,7 @@ Other workflows are technically possible but they are not in the main focus and 
 
 To have a workspace-binded multi-monitor setup, you can use:
 - [hyprsome](https://github.com/sopa0/hyprsome) plugin, (deprecated, but still functional and personally used)
-- [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) plugins inorder to achieve this.
+- [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) plugins inorder to achieve this. (Reported as having unstable use-cases)
 
 After binding your workspaces to monitors, you should enable the “Use workspace map” option on the relevant components (such as Workspaces and Overview).
 
