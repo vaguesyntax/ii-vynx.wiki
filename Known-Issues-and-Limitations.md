@@ -28,13 +28,19 @@ Then, configure your workspaceMap according to your setup:
 
 ### Reseting your config file
 
-After an option gets added or tweaked to config.json, you may have to reset your config file inorder to see the effect on your side. (It's a known issue and unlikely to be fixed because of the nature of config files). 
+When a new option is added or an existing one is modified in config.json, you may need to reset your local config file to see the changes. This is a known limitation and is unlikely to be fixed due to how config files work.
 
-You don't have to reset your config every time you update the dots (actually you don't have to reset your config in most cases, but do this only if its necessary), but you should update it when you don't see new options in the settings app (or config.json file).
+This happens because if an array or structure is changed upstream it cannot be automatically updated in your local config. Since your config is user-owned and editable, automatic merging could override your custom settings.
 
-**IMPORTANT**: Resetting your config will **completely default your config option values**, it means that **your config options will be gone**. **Backup your config file** mannually **before** resetting your config file.
+You do not need to reset your config every time you update the dots. In most cases this will not be necessary. Only reset your config if you notice that new options are missing in the settings app or inside your config.json. Or some missing parts in your shell like some components on the bar.
 
-To reset your config, simply kill the existing quickshell instance with `pkill qs`, delete your config.json file and restart the shell with `SUPER+CTRL+R`.
+**IMPORTANT**: Resetting your config will **restore all values to their defaults** meaning your current settings will be lost. Always **backup your config file** manually before resetting.
+
+To reset your config:
+
+1. Kill the current Quicskhell instance: `pkill qs`
+2. Delete your `config.json` file.
+3. Restart your shell with `SUPER+CTRL+R`.
 
 ### Not so rare hyprland crashes
 
