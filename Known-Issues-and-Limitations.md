@@ -4,7 +4,7 @@ While the hyprscrolling implementation is usable for daily usage, it is not comp
 
 Window resizing glitches wen windows are moved or resized with built-in hyprland functions (holding `SUPER` and left click to move, right click to resize). To avoid issues you should use plugin keybinds or scrolling overview style to move windows across workspaces. And this will unlikely to be fixed or properly implemented.
 
-**NOTE:** I hope scrolling layout will be natively supported with [this pr](https://github.com/hyprwm/Hyprland/pull/12890). And all of the problems related to hyprscrolling plugins wil be fixed.
+**NOTE:** I hope scrolling layout will be natively supported with [this PR](https://github.com/hyprwm/Hyprland/pull/12890). And all of the problems related to hyprscrolling plugins wil be fixed.
 
 ### Multi-Monitor Setups
 
