@@ -4,6 +4,8 @@ While the hyprscrolling implementation is usable for daily usage, it is not comp
 
 Window resizing glitches wen windows are moved or resized with built-in hyprland functions (holding `SUPER` and left click to move, right click to resize). To avoid issues you should use plugin keybinds or scrolling overview style to move windows across workspaces. And this will unlikely to be fixed or properly implemented.
 
+**NOTE:** I hope scrolling layout will be natively supported with [this pr](https://github.com/hyprwm/Hyprland/pull/12890). And all of the problems related to hyprscrolling plugins wil be fixed.
+
 ### Multi-Monitor Setups
 
 Almost every change or rework made in this repo mainly focuses on supporting workspace-binded multi-monitor usage. This means:
@@ -34,6 +36,6 @@ You don't have to reset your config every time you update the dots (actually you
 
 To reset your config, simply kill the existing quickshell instance with `pkill qs`, delete your config.json file and restart the shell with `SUPER+CTRL+R`.
 
-### Rare hyprland crashes
+### Not so rare hyprland crashes
 
 Unfortunately Hyprland loves to crash whenever it sees an oppurtinity. If Hyprland crashes and you can identify a reproducible cause related to this plugin, please consider opening an issue in the hyprscrolling plugin repository. This would be greatly appreciated.
