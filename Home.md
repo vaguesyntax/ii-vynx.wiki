@@ -18,13 +18,13 @@ You have to use my hyprscrolling plugin inorder to make shell run commands and c
 
 First, you have to delete the old hyprscrolling plugin if you have one:
 
-```
+```bash
 hyprpm remove hyprscrolling
 ```
 
 And then to install, simply run these on your terminal:
 
-```
+```bash
 hyprpm add https://github.com/vaguesyntax/hyprscrolling
 hyprpm enable hyprscrolling
 ```
@@ -53,7 +53,67 @@ Please refer to [this wiki page](https://github.com/vaguesyntax/ii-vynx/wiki/Kno
    <h1>～ timetable ～</h1>
 </div>
 
-This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [this PR](https://github.com/end-4/dots-hyprland/pull/1887), so its not mine. You can follow instructions on how to setup the timetable and sync it with google calendar [here](https://danklinux.com/docs/dankmaterialshell/calendar-integration)
+This dots also include a timetable that you can see when you toggle your cheatsheet. You would need a few dependecies for it to work. I copied almost 90% functionality from [this PR](https://github.com/end-4/dots-hyprland/pull/1887), so its not mine. 
+
+To setup your calendar and sync with google calendar:
+
+1. Install the required dependencies:
+
+```bash
+sudo pacman -S vdirsyncer khal python-aiohttp-oauthlib
+```
+
+2. Create `~/.vdirsyncer/config` like this:
+
+```toml
+[general]
+status_path = "~/.calendars/status"
+
+[pair personal_sync]
+a = "personal"
+b = "personallocal"
+collections = ["from a", "from b"]
+conflict_resolution = "a wins"
+metadata = ["color"]
+
+[storage personal]
+type = "google_calendar"
+token_file = "~/.vdirsyncer/google_calendar_token"
+client_id = "your_client_id" # Replace here with your client_id
+client_secret = "your_client_secret" # Replace here with your client_secret
+
+[storage personallocal]
+type = "filesystem"
+path = "~/.calendars/Personal"
+fileext = ".ics"
+```
+
+3. Login to [Google Cloud Console](https://console.cloud.google.com/)
+4. Go to [Google Calendar API](https://console.cloud.google.com/apis/api/calendar-json.googleapis.com/credentials?project=gen-lang-client-0755611334) credentials page and grab your `client_id` and `client_secret` API's
+5. Paste your API's into related places in your config file.
+6. And then initiliaze your vdirsyncer: 
+
+```bash
+vdirsyncer sync
+```
+
+7. (?) Configure khal:
+
+```bash
+khal configure
+```
+
+8. (Optional) Auto-sync, run this command:
+```bash
+crontab -e
+```
+And enter this command inorder to sync your calendar every 5 minutes:
+
+```
+*/5 * * * * /usr/bin/vdirsyncer sync
+```
+
+
 
 <div align="center">
    <h1>～ notes ～</h1>
