@@ -42,6 +42,10 @@ To reset your config:
 2. Delete your `config.json` file.
 3. Restart your shell with `SUPER+CTRL+R`.
 
+### Desync in lyrics with spotify
+
+You may face some desync issues with lyrics if you have enabled `crossfade` feature in spotify settings. You have to disable the `crossfade` feature to fix the desync issue in lyrics. Its unlikely to be fixed because its 90% related to spotify's `player.position` handling.
+
 ### Not so rare hyprland crashes
 
 Unfortunately Hyprland loves to crash whenever it sees an oppurtinity. If Hyprland crashes and you can identify a reproducible cause related to this plugin, please consider opening an issue in the hyprscrolling plugin repository. This would be greatly appreciated.
