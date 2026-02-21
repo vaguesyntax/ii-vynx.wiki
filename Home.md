@@ -129,6 +129,53 @@ After updating or switching to this version, your existing notes may appear miss
 
 After that you can delete the old `notes.txt` file, its not used anymore.
 
+<div align="center">
+   <h1>～ Media mode ～</h1>
+</div>
+
+Media mode allows you to see the lyrics of the songs and change the whole vibe of the shell with the currently playing music.
+
+To toggle it, add a keybind that runs `quickshell:mediaModeToggle`.
+Add a keybind like this to be more spesific:
+```
+bindd = Super, Z, Toggle media mode, global, quickshell:mediaModeToggle
+```
+
+| Plain lyrics | Synced lyrics |
+| ----------- | ----------- |
+| <img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/d6d98d09-9b39-4549-a337-d0dc0264a3ed" /> | <img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/9cc2c168-ca5e-4896-9bda-0117b3974428" /> |  
+
+
+
+
+
+Shell uses two different API's to fetch the lyrics. 
+
+1. [Lrclib](https://lrclib.net/)
+
+Lrclib supports timestamped lyrics, which is visually looks better however it doesnt support all of the songs. Works directly out of the box, no setup or api key is needed. Fetched lyrics are cached to a local file, helps reducing the api calls.
+
+2. [Genius](https://genius.com/)
+
+Genius supports almost ALL of the songs on the internet. Because it is community-driven and does not have a timestamp. But it does require some setup beforehand. 
+
+1. Installing a necessary package:
+```bash
+npm install --save genius-lyrics-api
+```
+
+This package fetches and returns the lyrics from genius. And after this you have to get your API key.
+
+2. Sign up/in to https://genius.com
+3. Go to https://genius.com/api-clients/new and create a new app.
+4. Click 'Create access token' button and copy your API key.
+5. Pass your api key through launcher: `/genius YOUR_API_KEY`.
+
+Done! Now you will be able to see the lyrics of your songs.
+
+**Tip:** Middle-clicking on to cover art resets the cover art, it may be usefull when image gets downloaded in a wrong format or smthng.
+
+
 
 <div align="center">
    <h1>～ credits ～</h1>
