@@ -143,7 +143,7 @@ bindd = Super, Z, Toggle media mode, global, quickshell:mediaModeToggle
 
 | Plain lyrics | Synced lyrics |
 | ----------- | ----------- |
-| <img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/d6d98d09-9b39-4549-a337-d0dc0264a3ed" /> | <img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/9cc2c168-ca5e-4896-9bda-0117b3974428" /> |  
+| <img width="480" height="260" alt="image" src="https://github.com/user-attachments/assets/d6d98d09-9b39-4549-a337-d0dc0264a3ed" /> | <img width="480" height="260" alt="image" src="https://github.com/user-attachments/assets/9cc2c168-ca5e-4896-9bda-0117b3974428" /> |  
 
 
 
