@@ -136,7 +136,7 @@ After that you can delete the old `notes.txt` file, its not used anymore.
 Media mode allows you to see the lyrics of the songs and change the whole vibe of the shell with the currently playing music.
 
 To toggle it, add a keybind that runs `quickshell:mediaModeToggle`.
-Add a keybind like this to be more spesific:
+Something like this to be more spesific:
 ```
 bindd = Super, Z, Toggle media mode, global, quickshell:mediaModeToggle
 ```
