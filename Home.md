@@ -130,7 +130,7 @@ After updating or switching to this version, your existing notes may appear miss
 After that you can delete the old `notes.txt` file, its not used anymore.
 
 <div align="center">
-   <h1>～ Media mode ～</h1>
+   <h1>～ media mode ～</h1>
 </div>
 
 Media mode allows you to see the lyrics of the songs and change the whole vibe of the shell with the currently playing music.
