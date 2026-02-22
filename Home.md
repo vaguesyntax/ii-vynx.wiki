@@ -4,6 +4,9 @@
 
 This wiki showes how you can implement built-in functionalities to your setup. Do changes at your own risk. If you really think there is a bug or a problem in my dots or in my hyprscrolling plugin, please open a Github Issue or contact me on Discord. Please use [original dots](https://github.com/end-4/dots-hyprland) for a more stable hyprland dots.
 
+
+Please refer to [this wiki page](https://github.com/vaguesyntax/ii-vynx/wiki/Known-Issues-and-Limitations) to see the details of known issues about this repo and limitations of hyprscrolling plugin implementation
+
 <div align="center">
    <h1>～ hyprscrolling implementation (wip) ～</h1>
 </div>
@@ -40,14 +43,7 @@ This installs hyprscrolling plugin and enables it, but you also have to set your
 After installing the plugin, go to:
 `ii settings → Interface → Overview`
 
-Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior. **(WIP)** And you can also select `scrolling` overview style to have a Niri-like scrollable overview. 
-
-<div align="center">
-   <h1>～ known issues and limitations ～</h1>
-</div>
-
-Please refer to [this wiki page](https://github.com/vaguesyntax/ii-vynx/wiki/Known-Issues-and-Limitations) to see the details of known issues about this repo and limitations of hyprscrolling plugin implementation
-
+Enable the **Hyprscrolling implementation** option. This switches the overview’s window action handling to use scroll-based layout logic instead of traditional tiling behavior. **(WIP)** And you can also select `scrolling` overview style to have a Niri-like scrollable overview.
 
 <div align="center">
    <h1>～ timetable ～</h1>
