@@ -76,7 +76,8 @@ And enter this command inorder to sync your calendar every 5 minutes:
 </div>
 
 Vynx cli has these commands available currently: run, restart, update, remove-cli, hyprset
-The other commands are self explanatory.
+
+Most of the commands should be self explanatory.
 
 <h3> Hyprset: </h3> 
 
