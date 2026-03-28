@@ -71,7 +71,22 @@ And enter this command inorder to sync your calendar every 5 minutes:
 */5 * * * * /usr/bin/vdirsyncer sync
 ```
 
+<div align="center">
+   <h1>～ vynx-cli ～</h1>
+</div>
 
+Vynx cli has these commands available currently: run, restart, update, remove-cli, hyprset
+The other commands are self explanatory.
+
+<h3> Hyprset: </h3> 
+
+Hyprset allows you to change the hyprland configs from terminal permanently. While `hyprctl keyword` is a thing, it does not change the file directly. It only changes the current variable state. But `hyprset` command directly changes the custom ii-vynx hyprland settings file which is located at `~/.local/share/ii-vynx/hyprland.conf`. 
+
+Setup command should automatically add this to your main `hyprland.conf` file, but you can add it manually if it doesn't add it:
+```
+# ii-vynx
+source = /home/username/.local/share/ii-vynx/hyprland.conf
+```
 
 <div align="center">
    <h1>～ notes ～</h1>
