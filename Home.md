@@ -143,7 +143,7 @@ Media mode allows you to see the lyrics of the songs and change the whole vibe o
 To toggle it, add a keybind that runs `quickshell:mediaModeToggle`.
 Something like this to be more spesific:
 ```
-bindd = Super, Z, Toggle media mode, global, quickshell:mediaModeToggle
+hl.bind("SUPER + Z", hl.dsp.global("quickshell:mediaModeToggle"))
 ```
 
 | Plain lyrics | Synced lyrics |
