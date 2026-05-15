@@ -8,6 +8,21 @@ This wiki showes how you can implement built-in functionalities to your setup. D
 Please refer to [this wiki page](https://github.com/vaguesyntax/ii-vynx/wiki/Known-Issues-and-Limitations) to see the details of known issues about this repo
 
 <div align="center">
+   <h1>～ localsend implementation ～</h1>
+</div>
+
+This shell also comes with a built-in localsend implementation. You dont have to open a separate app to send or receive files from localsend. All features (sendind files, receiving files with an official localsend compatible server, scan for devices) are available in the shell. You just have to have the `localsend-cli` inorder to use this features. 
+
+You can check the source code on localsend-cli repo: [vaguesyntax/localsend-cli](https://github.com/vaguesyntax/localsend-cli)
+
+Or you can just download it via pip:
+```
+pip install localsend-cli
+```
+
+P.S. Check the clock widget popup on the bar for a surprise
+
+<div align="center">
    <h1>～ timetable ～</h1>
 </div>
 
