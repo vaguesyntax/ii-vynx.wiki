@@ -22,6 +22,13 @@ pip install localsend-cli
 
 P.S. Check the clock widget popup on the bar for a surprise
 
+> [!TIP]  
+> If your device is not detected while sending a file and the popup is stuck on "Devices waiting...":
+> - Try restarting the LocalSend app on your phone
+> - Switch between the "Send" and "Receive" tabs a few times on your phone
+> 
+> In some cases, the LocalSend discovery service may fail to catch the device while it is already running in the background. This is usually related to the discovery protocol, not a shell-specific issue.
+
 <div align="center">
    <h1>～ timetable ～</h1>
 </div>
